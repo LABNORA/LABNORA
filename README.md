@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hi 👋, I'm Eng. Nora Alshure</h1>
+<h1 align="center">Hi 👋, I'm Eng. Nora Alshure</h1>
 <h3 align="center">Electronics & Communications Engineer | Python Developer | Flutter Mobile Developer | IoT & Embedded Systems | Bot Developer | Cybersecurity Enthusiast</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=labnora&label=Profile%20views&color=0e75b6&style=flat" alt="labnora" /> </p>
