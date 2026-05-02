@@ -21,7 +21,7 @@
 
 - 💬 Ask me about **Python, Arduino, ESP32, Mobile Development, and IoT Systems**
 
-- 📫 How to reach me **NORA LAB@gmail.com**
+- 📫 How to reach me **NORALAB20@gmail.com**
 
 - ⚡ Fun fact **I enjoy turning ideas into real-world smart systems 🤖**
 
